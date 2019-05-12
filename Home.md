@@ -5,6 +5,6 @@ The code at the moment is at the build stage. When run, it auto generates a user
 
 The returned response is a JSON object containing matched users and the percentage of match.
 
-Interest Match Api: match/getmatch/{id}/byrange/{range}  ..... where id <= 100 and range <= 100
+Interest Match Api: match/getmatch/{id}/byrange/{range}  ..... where 1 < id <= 100 and range <= 99
 
 Updates coming soon.
